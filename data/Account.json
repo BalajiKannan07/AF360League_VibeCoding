@@ -1,0 +1,32 @@
+{
+    "records": [
+        {
+            "attributes": {
+                "type": "Account",
+                "referenceId": "AccountRef1"
+            },
+            "FirstName": "Ben",
+            "LastName": "Johnson",
+            "RecordTypeId": "012WU000009EqKyYAK"
+        },
+        {
+            "attributes": {
+                "type": "Account",
+                "referenceId": "AccountRef2"
+            },
+            "FirstName": "Maria",
+            "LastName": "Lee",
+            "RecordTypeId": "012WU000009EqKyYAK"
+        }
+        ,
+        {
+            "attributes": {
+                "type": "Account",
+                "referenceId": "AccountRef3"
+            },
+            "FirstName": "Julia",
+            "LastName": "Thomas",
+            "RecordTypeId": "012WU000009EqKyYAK"
+        }
+    ]
+}
